@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "tutorial-modabhy",
+	"version": "${version}",
+	"name": "tutorialmodabhy",
+	"description": "Tutorial mod for abhy",
+	"authors": [
+		"Abhy"
+	],
+	"contact": {
+		"homepage": "https://tutorialmodabhy.net",
+		"sources": "https://github.com/tutorialmodabhy/1.21"
+	},
+	"license": "MIT",
+	"icon": "assets/tutorial-modabhy/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.abhy.tutorialmod.Tutorialmodabhy"
+		],
+		"fabric-datagen": [
+			"net.abhy.tutorialmod.TutorialmodabhyDataGenerator"
+		],
+		"client": [
+			"net.abhy.tutorialmod.TutorialmodabhyClientclass"
+		]
+	},
+	"mixins": [
+		"tutorial-modabhy.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
